@@ -1,0 +1,30 @@
+  473  cd Assignment_2
+  474  ls -all
+  475  git init
+  476  touch feature{1,2}.txt
+  477  git commi
+  478  git branch
+  479  git add .
+  480  git branch
+  481  git commit -m "Two Files Added into Master Branch"
+  482  git branchg
+  483  git branch
+  484  git branch -c develop feature1 feature2
+  485  git branch -c develop 
+  486  git switch develop 
+  487  git branch
+  488  git branch -c feature1
+  489  git branch -c feature2
+  490  touch develop.txt
+  491  git status
+  492  git stash
+  493* git status 
+  494  git stash -u
+  495  git switch feature1
+  496  touch new.txt
+  497  git status
+  498  git add . && git commit -m "new.txt added"
+  499  git switch develop
+  500  git stash apply
+  501  git add . && git commit -m "develop.txt added"
+  502  history >> Commands.txt
